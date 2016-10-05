@@ -6,7 +6,7 @@ This will contain the explaination and usages of every function this library con
 - git
 	- template
   		- hooks
-			- [post-commit](git/template/post-commit-hook)
+			- [post-commit](post-commit-hook)
 	- gitBranch
 	- gitClone
 	- gitFirstRun
