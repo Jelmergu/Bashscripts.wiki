@@ -2,7 +2,7 @@
 - git
 	- template
   		- hooks
-			- [post-commit](git/template/post-commit-hook)
+			- [post-commit](post-commit-hook)
 	- gitBranch
 	- gitClone
 	- gitFirstRun
