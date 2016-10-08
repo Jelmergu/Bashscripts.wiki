@@ -1,4 +1,4 @@
-- Bashstart.sh
+- [Bashstart.sh](Bashstart)
 - git
 	- template
   		- hooks
@@ -10,8 +10,8 @@
 	- [gitPull](gitPull)
 	- [gitPush](gitPush)
 	- [parseGitBranch](parseGitBranch)
-- function_addAlias
-- function_md
-- function_rd
-- function_rebash
-- function_up
+- [function_addAlias](addAlias)
+- [function_md](md)
+- [function_rd](rd)
+- [function_rebash](rebash)
+- [function_up](up)
