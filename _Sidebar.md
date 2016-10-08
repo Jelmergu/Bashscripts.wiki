@@ -3,13 +3,13 @@
 	- template
   		- hooks
 			- [post-commit](post-commit-hook)
-	- gitBranch
-	- gitClone
-	- gitFirstRun
-	- gitInit
-	- gitPull
-	- gitPush
-	- parseGitBranch
+	- [gitBranch](gitBranch)
+	- [gitClone](gitClone)
+	- [gitFirstRun](gitFirstRun)
+	- [gitInit](gitInit)
+	- [gitPull](gitPull)
+	- [gitPush](gitPush)
+	- [parseGitBranch](parseGitBranch)
 - function_addAlias
 - function_md
 - function_rd
