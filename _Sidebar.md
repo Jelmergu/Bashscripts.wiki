@@ -10,6 +10,7 @@
 	- [gitPull](gitPull)
 	- [gitPush](gitPush)
 	- [parseGitBranch](parseGitBranch)
+	- [toWiki](toWiki)
 - [function_addAlias](addAlias)
 - [function_md](md)
 - [function_rd](rd)
