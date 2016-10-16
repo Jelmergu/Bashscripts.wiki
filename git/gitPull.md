@@ -5,6 +5,7 @@ Git allows users to pull changes from an online repository by using `git pull`. 
 
 ## About gitPull
 `gitPull` selects the current branch you are on and pulls that branch from the remote called origin. It is still possible to specify a different branch and/or remote, though
+When changes are detected, `gitPull` will stash the changes before pulling and pop the changes back afterwards
 
 ## Arguments
 
