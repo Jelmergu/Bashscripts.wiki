@@ -16,3 +16,4 @@
 - [function_rd](rd)
 - [function_rebash](rebash)
 - [function_up](up)
+- [function_contains](contains)
